@@ -1,0 +1,446 @@
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+:root {
+  --color-general:   #66615b;
+  --color-titulos:   #111111;
+  --color-icono-naranja: #f5593d;
+  --color-icono-gris: #888;
+  --fondo-azul:      #f5fafd;
+  --fondo-footer:    #252422;
+  --letra-footer:    #ffffff;
+  --color-hero-start: #f5593d;
+  --color-hero-end:   #e93b77;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  color: var(--color-general);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Dosis', sans-serif;
+  color: var(--color-titulos);
+}
+
+a { text-decoration: none; }
+
+#mainHeader {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  background: transparent;
+}
+
+#mainHeader.sticky {
+  background: rgba(233, 59, 119, 0.95);
+  box-shadow: 0 2px 16px rgba(0,0,0,0.18);
+}
+
+#mainNav {
+  padding: 18px 0;
+}
+
+.navbar-brand {
+  font-family: 'Dosis', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #fff !important;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: 0.05em;
+}
+
+.nav-logo {
+  height: 32px;
+  width: auto;
+  filter: brightness(0) invert(1);
+}
+
+.navbar-nav .nav-link {
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.9) !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.4rem 0.9rem;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #fff !important;
+  opacity: 0.8;
+}
+
+.btn-nav-download {
+  border: 2px solid #fff !important;
+  border-radius: 20px;
+  padding: 0.35rem 1.1rem !important;
+  transition: background 0.25s, color 0.25s !important;
+}
+.btn-nav-download:hover {
+  background: #fff !important;
+  color: var(--color-hero-end) !important;
+  opacity: 1 !important;
+}
+
+#hero {
+  background: linear-gradient(135deg, var(--color-hero-start), var(--color-hero-end));
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.hero-row {
+  min-height: calc(100vh - 80px);
+  padding: 60px 0 40px;
+}
+
+.hero-text {
+  color: #fff;
+}
+
+.hero-title {
+  font-family: 'Dosis', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 1.2rem;
+}
+
+.hero-desc {
+  font-size: 0.97rem;
+  color: rgba(255,255,255,0.88);
+  line-height: 1.75;
+  margin-bottom: 1.4rem;
+  max-width: 480px;
+}
+
+.hero-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.hero-list li {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.9);
+  padding: 0.25rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.hero-list li i {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.9rem;
+}
+
+.btn-hero {
+  display: inline-block;
+  border: 2px solid #fff;
+  color: #fff;
+  font-family: 'Dosis', sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  padding: 0.7rem 1.8rem;
+  border-radius: 25px;
+  text-transform: uppercase;
+}
+.btn-hero:hover {
+  background: #fff;
+  color: var(--color-hero-end);
+}
+
+.hero-phone {
+  max-height: 520px;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.25));
+}
+
+.section-features {
+  background: #fff;
+  padding: 80px 0;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+}
+
+.feature-icon {
+  flex-shrink: 0;
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.feature-icon i {
+  font-size: 2rem;
+  color: var(--color-icono-naranja);
+}
+
+.feature-title {
+  font-family: 'Dosis', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-titulos);
+  margin-bottom: 0.4rem;
+}
+
+.feature-desc {
+  font-size: 0.88rem;
+  color: var(--color-general);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.section-about {
+  background: #fff;
+  padding: 80px 0;
+}
+
+.about-img {
+  border-radius: 8px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+}
+
+.about-title {
+  font-family: 'Dosis', sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: var(--color-titulos);
+  margin-bottom: 1rem;
+}
+
+.about-desc {
+  font-size: 0.95rem;
+  color: var(--color-general);
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.about-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.about-list li {
+  font-size: 0.92rem;
+  color: var(--color-general);
+  padding: 0.3rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.about-list li i {
+  color: var(--color-icono-naranja);
+}
+
+.section-screenshots {
+  background: var(--fondo-azul);
+  padding: 80px 0;
+}
+
+.section-header {
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  font-family: 'Dosis', sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: var(--color-titulos);
+  margin-bottom: 0.8rem;
+}
+
+.section-subtitle {
+  font-size: 0.9rem;
+  color: var(--color-general);
+  line-height: 1.7;
+}
+
+.screenshots-carousel .owl-item img {
+  border-radius: 6px;
+}
+
+.owl-nav button.owl-prev,
+.owl-nav button.owl-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--color-icono-naranja) !important;
+  color: #fff !important;
+  width: 40px;
+  height: 40px;
+  border-radius: 50% !important;
+  font-size: 1rem !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+.owl-nav button.owl-prev { left: -20px; }
+.owl-nav button.owl-next { right: -20px; }
+.owl-nav button:hover {
+  background: #d4432b !important;
+}
+
+.owl-carousel { position: relative; }
+
+.section-testimonials {
+  background: var(--fondo-azul);
+  padding: 80px 0;
+  border-top: 1px solid rgba(0,0,0,0.06);
+}
+
+.testimonial-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.8rem;
+  height: 100%;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+}
+
+.testimonial-text {
+  font-size: 0.88rem;
+  color: var(--color-general);
+  line-height: 1.75;
+  margin-bottom: 1.4rem;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.testimonial-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.testimonial-name {
+  display: block;
+  font-family: 'Dosis', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-titulos);
+}
+
+.testimonial-role {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--color-general);
+}
+
+.section-download {
+  background: linear-gradient(135deg, var(--color-hero-start), var(--color-hero-end));
+  padding: 80px 0;
+}
+
+.download-title {
+  font-family: 'Dosis', sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: #fff;
+}
+
+.download-card {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background: rgba(255,255,255,0.12);
+  border: 2px solid rgba(255,255,255,0.4);
+  border-radius: 10px;
+  padding: 1.4rem 1.8rem;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.25s, transform 0.2s;
+  width: 100%;
+}
+.download-card:hover {
+  background: rgba(255,255,255,0.22);
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.download-icon {
+  font-size: 2.4rem;
+  color: var(--color-icono-gris);
+  flex-shrink: 0;
+}
+
+.download-store {
+  display: block;
+  font-family: 'Dosis', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.download-source {
+  display: block;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.75);
+}
+
+.site-footer {
+  background: var(--fondo-footer);
+  padding: 30px 0;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-socials a {
+  color: rgba(255,255,255,0.7);
+  font-size: 1.1rem;
+  transition: color 0.2s;
+}
+.footer-socials a:hover {
+  color: var(--color-icono-naranja);
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.55);
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+@media (max-width: 991px) {
+  .hero-row { padding: 40px 0 20px; }
+  .hero-phone { max-height: 320px; margin-top: 2rem; }
+  .feature-item { flex-direction: column; }
+  .owl-nav button.owl-prev { left: 0; }
+  .owl-nav button.owl-next { right: 0; }
+}
+
+@media (max-width: 575px) {
+  .hero-title { font-size: 1.8rem; }
+  .download-card { padding: 1rem 1.2rem; }
+}
